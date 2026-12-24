@@ -1,6 +1,6 @@
 # Hi, I'm P.M.C
 
-Over a decade consulting on and implementing scalable enterprise systems. Hands-on builder of agentic AI and enterprise knowledge systems, and AI researcher.
+Over a decade consulting on and implementing scalable enterprise systems. Hands-on builder of agentic AI and enterprise knowledge systems, and security researcher.
 
 **Building**
 - [Lomara](https://lomara.ai): an AI suite for architecture, engineering and construction (AEC)
