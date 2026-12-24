@@ -4,7 +4,7 @@ Over a decade consulting on and implementing scalable enterprise systems. Hands-
 
 **Building**
 - [Lomara](https://lomara.ai): an AI suite for architecture, engineering and construction (AEC)
-- [Elfie.co](https://elfie.co): an AI suite for enterprise healthcare providers
+- [Elfie.co](https://elfie.co): an AI suite for enterprise healthcare providers ([@pmcinelfie](https://github.com/pmcinelfie))
 - [The AI Factory](https://ainative.build): open-source agent tooling, and applied AI for small and mid-sized businesses
 
 **Researching**
